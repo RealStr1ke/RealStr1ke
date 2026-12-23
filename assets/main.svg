@@ -42,7 +42,7 @@
                                     <rect class="day" x="135" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="150" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="165" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="180" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="180" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
                                     <rect class="day" x="195" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                 </g>
                             </svg>
@@ -82,7 +82,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
                             </svg>
-                            2576 Commits
+                            2578 Commits
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -190,7 +190,7 @@
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                         <path fill-rule="evenodd" d="M2.75 1.5a.25.25 0 00-.25.25v12.5c0 .138.112.25.25.25h10.5a.25.25 0 00.25-.25V4.664a.25.25 0 00-.073-.177l-2.914-2.914a.25.25 0 00-.177-.073H2.75zM1 1.75C1 .784 1.784 0 2.75 0h7.586c.464 0 .909.184 1.237.513l2.914 2.914c.329.328.513.773.513 1.237v9.586A1.75 1.75 0 0113.25 16H2.75A1.75 1.75 0 011 14.25V1.75zm7 1.5a.75.75 0 01.75.75v1.5h1.5a.75.75 0 010 1.5h-1.5v1.5a.75.75 0 01-1.5 0V7h-1.5a.75.75 0 010-1.5h1.5V4A.75.75 0 018 3.25zm-3 8a.75.75 0 01.75-.75h4.5a.75.75 0 010 1.5h-4.5a.75.75 0 01-.75-.75z"/>
                                     </svg>
-                                    5.39m added, 4.89m removed
+                                    9.52m added, 8.16m removed
                                 </div>
                             </section>
                             <section>
@@ -238,14 +238,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="138.3259065028748" height="8" fill="#89e051"/>
-                    <rect mask="url(#languages-bar)" x="138.3259065028748" y="0" width="84.59396988860686" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="222.9198763914817" y="0" width="81.78974989229945" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="304.7096262837811" y="0" width="79.69293316598565" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="384.4025594497668" y="0" width="33.5748038544672" height="8" fill="#000080"/>
-                    <rect mask="url(#languages-bar)" x="417.97736330423396" y="0" width="20.687299168794258" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="438.6646624730282" y="0" width="16.669015253380678" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="455.33367772640884" y="0" width="4.666322273591081" height="8" fill="#012456"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="137.0760860324747" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="137.0760860324747" y="0" width="83.82963529711807" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="220.9057213295928" y="0" width="81.05075235909207" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="301.95647368868487" y="0" width="78.97288106775483" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="380.9293547564397" y="0" width="35.44367933350336" height="8" fill="#000080"/>
+                    <rect mask="url(#languages-bar)" x="416.373034089943" y="0" width="20.500382555470544" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="436.87341664541356" y="0" width="16.51840516874947" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="453.39182181416305" y="0" width="6.608178185836946" height="8" fill="#c6538c"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -292,9 +292,9 @@
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                            <path fill="#012456" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                            <path fill="#c6538c" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                         </svg>
-                        PowerShell
+                        SCSS
                     </div>
                 </div>
             </section>
@@ -395,7 +395,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 22 Dec 2026, 00:30:30 (timezone America/Montreal) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 22 Dec 2026, 23:44:50 (timezone America/Montreal) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
